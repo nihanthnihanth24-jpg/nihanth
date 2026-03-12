@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RCB Fan Page with Lollipop</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #ff0000, #ffcc00);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  text-align: center;
+  color: white;
+}
+
+/* Hero Section */
+.hero h1 {
+  font-size: 50px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+/* Lollipop */
+.lollipop {
+  position: relative;
+  width: 50px;
+  height: 50px;
+  background: radial-gradient(circle at 25px 25px, #ff0000 40%, #ffff00 100%);
+  border-radius: 50%;
+  margin: 20px auto;
+  display: inline-block;
+  cursor: pointer;
+  animation: swing 2s infinite alternate;
+  text-decoration: none;
+}
+
+.lollipop::after {
+  content: '';
+  position: absolute;
+  bottom: -70px;
+  left: 23px;
+  width: 4px;
+  height: 70px;
+  background: #fff;
+  border-radius: 2px;
+}
+
+/* Swing animation */
+@keyframes swing {
+  0% { transform: rotate(-10deg); }
+  50% { transform: rotate(10deg); }
+  100% { transform: rotate(-10deg); }
+}
+
+/* Footer */
+footer {
+  margin-top: 50px;
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+  <h1>Royal Challengers Bangalore</h1>
+  <p>Welcome to the official fan page!</p>
+  <!-- Clickable lollipop -->
+  <a class="lollipop" href="https://www.iplt20.com/teams/royal-challengers-bangalore/squad" target="_blank" title="View RCB Players"></a>
+  <p>Click the lollipop to view RCB team players!</p>
+</section>
+
+<footer>
+<p>© 2026 RCB Fan Page</p>
+</footer>
+
+</body>
+</html>
